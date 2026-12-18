@@ -1,0 +1,79 @@
+# =====================================================================
+#  SITE SETTINGS
+#  This file controls everything in the left sidebar: your name, job
+#  title, menu, contact details and links.
+#  NOTE: after editing this file, GitHub rebuilds the site automatically
+#  (takes ~1 minute). When previewing locally, restart `jekyll serve`
+#  because this file is only read at start-up.
+# =====================================================================
+
+title: Elia Benveniste
+
+# Lines shown under your name in the sidebar (Markdown links allowed).
+positions:
+  - "Principal Research Economist, [EBRD](https://www.ebrd.com/home/what-we-do/office-of-the-chief-economist.html)"
+  - "Research Affiliate, [RFBerlin](https://www.rfberlin.com/)"
+
+# Used by search engines and link previews (e.g. when shared on LinkedIn).
+description: >-
+  Elia Benveniste, Principal Research Economist at the EBRD. Research on labor,
+  migration, development and personnel economics.
+
+# Optional profile photo shown in the sidebar. Put the image in the
+# `images/` folder and uncomment the line below.
+# photo: images/profile.jpg
+
+# ---------------------------------------------------------------------
+#  Menu (sidebar). Use a path like /research/ for pages of this site,
+#  a file name like /BenvenisteCV.pdf for a PDF, or a full https:// link
+#  for external pages. Order here = order on the site.
+# ---------------------------------------------------------------------
+navigation:
+  - title: Home
+    url: /
+  - title: Research
+    url: /research/
+  - title: Teaching
+    url: /teaching/
+  - title: CV
+    url: /BenvenisteCV.pdf
+  - title: OCE Research Seminars
+    url: https://sites.google.com/view/oceseminars/home-page
+
+# ---------------------------------------------------------------------
+#  Contact block (sidebar)
+# ---------------------------------------------------------------------
+emails:
+  - benvenie [at] ebrd.com
+  - eliabenv [at] gmail.com
+
+links:
+  - title: CV (pdf)
+    url: /BenvenisteCV.pdf
+  - title: LinkedIn
+    url: http://www.linkedin.com/in/elia-benveniste-4468612a9
+  - title: GitHub
+    url: https://github.com/eliabenv
+
+# =====================================================================
+#  TECHNICAL SETTINGS — you normally never need to touch these.
+# =====================================================================
+
+# The site lives at https://eliabenv.github.io/elia-benveniste-website/
+# If you ever move it to https://eliabenv.github.io/ (a repository named
+# eliabenv.github.io) or to a custom domain, set baseurl to "".
+url: https://eliabenv.github.io
+baseurl: /elia-benveniste-website
+
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-seo-tag
+
+lang: en-US
+
+# Files that should not be published as part of the site.
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

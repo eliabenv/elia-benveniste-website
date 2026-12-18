@@ -1,0 +1,114 @@
+# =====================================================================
+#  PAPERS — everything on the Research page comes from this file.
+#
+#  There are four lists below: publications, working_papers,
+#  work_in_progress and policy. A list that is empty ([]) is hidden.
+#  Papers appear in the order you write them (newest first is typical).
+#
+#  To add a paper, copy this template into the right list and fill it in.
+#  Only `title` is required; delete the lines you don't need.
+#
+#  - title: "Title of the Paper"
+#    url: my_paper.pdf                 # the title links here: a PDF in this
+#                                      # repository, or a full https:// link
+#    note: "Job Market Paper"          # shown in italics after the title
+#    coauthors: [First Coauthor, Second Coauthor]   # names as in coauthors.yml
+#    venue: "*Journal Name*, 2027"     # where it is published / series numbers
+#    links:                            # extra links shown as [label]
+#      - label: slides
+#        url: my_slides.pdf
+#    coverage:                         # media coverage, shown as a list of links
+#      - label: Reuters
+#        url: https://...
+#    abstract: >
+#      Text of the abstract. It can span several lines as long as
+#      every line is indented like this one.
+#
+#  Text fields accept Markdown: *italics*, **bold**, [link](https://...).
+#  Put text containing a colon (:) inside "double quotes".
+# =====================================================================
+
+publications: []
+
+working_papers:
+
+  - title: "Buying Out the Means of Production: Wages and Productivity in Labor-Managed Firms"
+    url: benveniste_jmp.pdf
+    note: "former Job Market Paper"
+    venue: "RFBerlin Discussion Paper 117/26; WorkINPS Paper No. 126"
+    abstract: >
+      This paper studies the effect of labor management – majority employee ownership of
+      a firm – on firm-level wage distributions and performance. Using matched employer-employee
+      data from Italy, I exploit worker buyouts (WBOs) as sharp transitions from conventional
+      ownership to labor management. I compare WBO firms to observationally similar restructuring
+      firms that remain conventionally owned. Labor management reduces base wages by 9 percent,
+      but (insignificantly) increases total compensation when accounting for profit-based labor
+      dividends. Within-firm wage inequality decreases markedly, and firms become significantly
+      less hierarchical. I find no evidence of lower productivity or reduced investment. Overall,
+      labor management generates substantial within-firm wage compression without reduced
+      operational efficiency.
+
+  - title: "Industrial Policy and Local Manufacturing"
+    url: abps_manuscript.pdf
+    coauthors: [Francesco Amodio, Hoang Pham, Marco Sanfilippo]
+    venue: "EBRD Working Paper 316"
+    abstract: >
+      Industrial policy typically aims to develop large-scale formal manufacturing. This paper
+      shows that its effects extend to small-scale, often informal, manufacturing. Using
+      firm-level data from Ethiopia and a shift-share research design, we estimate the effects
+      of national industrial policy on local manufacturing across the entire firm size
+      distribution. We document positive effects on small-scale manufacturing activity and
+      employment. We provide suggestive evidence that these effects are driven, at least partly,
+      by higher local income and consumer demand, which stimulate activity and employment among
+      small firms serving local markets. We find limited evidence of production linkages between
+      small and large firms.
+
+  - title: "Migrant Regularization as Climate Adaptation"
+    url: abcr_october2026.pdf
+    coauthors: [Francesco Amodio, Mario F. Carillo, Marc Riudavets-Barcons]
+    venue: "CEPR Discussion Paper No. 20750; RFBerlin Discussion Paper 279/26"
+    links:
+      - label: cite
+        url: https://drive.google.com/uc?export=download&id=1W9Eo0RyKq8gTeIQt2kJFINVXHgrjlTOu
+    abstract: >
+      We show that granting migrants legal status enables climate adaptation by making extreme
+      heat less dangerous. We study Spain's 2005 regularization program, which granted work
+      permits to approximately 600,000 undocumented migrants. We examine its effect on
+      heat-related hospitalizations among working-age individuals, primarily for heat strokes
+      resulting from strenuous work in high temperatures. Our triple-difference design combines
+      the timing of the reform, cross-provincial variation in pre-reform shares of undocumented
+      migrants, and within-province variation in extreme heat. Following regularization, an
+      additional day above 35°C became 3.3 percentage points less likely to result in a
+      heat-related hospitalization in exposed provinces relative to unexposed provinces, a 9.4%
+      decline relative to the pre-reform mean. The evidence points to improved outside options
+      as the main mechanism: migrant workers reallocate away from agriculture, the most
+      heat-exposed sector. These findings indicate that labor market institutions can
+      facilitate climate adaptation by expanding workers' access to safer jobs.
+
+work_in_progress: []
+
+policy:
+
+  - title: "Creating comparative advantage"
+    url: https://www.ebrd.com/home/news-and-events/publications/economics/transition-reports/transition-report-2026-27.html
+    coauthors: [Zsóka Kóczán, Oleg Konovalov, Can Mutlu, Alexander Plekhanov, Wenzhi Wang, Felix Winkelmayer]
+    venue: "*Transition Report 2026-27*, EBRD"
+    coverage:
+      - label: AFP
+        url: https://fr.tradingview.com/news/afp:50091693402c4:0/
+      - label: Devex
+        url: https://www.devex.com/news/ebrd-s-chief-economist-on-how-ai-defense-geopolitics-require-reinvention-113907/amp
+      - label: fDi Intelligence
+        url: https://www.fdiintelligence.com/content/b285851b-efe5-45b7-b950-4d45d7f71088
+      - label: Le Figaro
+        url: https://www.lefigaro.fr/conjoncture/les-depenses-dans-la-defense-musclent-la-croissance-economique-en-europe-de-l-est-20261117
+      - label: Forbes Middle East
+        url: https://www.forbesmiddleeast.com/industry/economy/ebrd-economies-hold-just-08-of-global-ai-exports-despite-wider-trade-presence
+      - label: Frankfurter Allgemeine
+        url: https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/ebrd-bericht-osteuropa-ist-gut-aufgestellt-fuer-ki-und-ruestungswandel-accg-201687285.html
+      - label: IntelliNews
+        url: https://www.intellinews.com/ebrd-says-ai-and-defence-booms-offer-emerging-europe-new-export-opportunities-485599/?source=baltic-states
+      - label: Reuters
+        url: https://www.reuters.com/business/finance/developing-economies-risk-missing-out-defence-ai-boom-ebrd-warns-2026-11-17/
+      - label: Trade Finance Global
+        url: https://www.tradefinanceglobal.com/posts/defence-spending-boosts-gdp-in-ebrd-economies-but-most-rely-on-imports/

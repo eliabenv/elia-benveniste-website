@@ -1,0 +1,66 @@
+---
+# The two lines of dashes above are required: they tell Jekyll to compile this file.
+---
+
+// 1) Load the original Minimal theme styles (by orderedlist).
+@import "jekyll-theme-minimal";
+@import "fonts";
+@import "rouge-github";
+
+// 2) Customizations on top of the theme. Change colors here.
+$link-color:  #267CB9;   // links (theme default blue)
+$link-hover:  #1a5a87;   // links on mouse-over
+$text-color:  #595959;   // body text
+$title-color: #222;      // titles
+
+body  { color: $text-color; font-size: 15px; }
+a     { color: $link-color; }
+a:hover, a:focus { color: $link-hover; font-weight: inherit; text-decoration: underline; }
+
+// ---- Sidebar ---------------------------------------------------------
+header h1 { margin-bottom: 10px; }
+header h1 a { color: $title-color; }
+header h1 a:hover { text-decoration: none; }
+header .position { margin: 0 0 2px; font-size: 13px; }
+header .photo { display: block; width: 160px; margin: 18px 0 0; border-radius: 4px; }
+
+header nav ul { list-style: none; padding: 0; margin: 24px 0; }
+header nav li { margin: 0 0 8px; font-size: 15px; }
+header nav a.current { color: $title-color; font-weight: 700; }
+
+header .contact { font-size: 12px; line-height: 1.6; }
+header .contact p { margin-bottom: 10px; }
+
+// ---- Content ---------------------------------------------------------
+section h1 { font-size: 24px; margin-bottom: 24px; }
+section h2 { font-size: 18px; margin: 32px 0 14px; padding-bottom: 6px; border-bottom: 1px solid #e5e5e5; }
+section h1 + h2 { margin-top: 0; }
+
+.news {
+  background: #f6f8fa;
+  border-left: 3px solid $link-color;
+  padding: 10px 14px;
+  margin: 0 0 28px;
+  font-size: 14px;
+  p { margin: 0; }
+}
+
+ul.papers { list-style: none; padding: 0; }
+ul.papers > li { margin: 0 0 22px; }
+.paper-title { color: $title-color; font-weight: 700; }
+.paper-title a { color: $link-color; }
+.paper-title a:hover { color: $link-hover; }
+.paper-venue, .paper-coverage, .paper-links { font-size: 13px; }
+
+details { margin-top: 4px; font-size: 13px; }
+details summary { cursor: pointer; color: $link-color; width: max-content; }
+details[open] summary { margin-bottom: 6px; }
+details p { margin: 0; }
+
+// ---- Layout tweaks (desktop only) ---------------------------------------
+@media screen and (min-width: 961px) {
+  // Let a tall sidebar scroll instead of being cut off on small screens.
+  header { max-height: calc(100vh - 100px); overflow-y: auto; }
+  // Footer sits under the content instead of being pinned to the bottom-left.
+  footer { position: static; float: right; width: 500px; }
+}

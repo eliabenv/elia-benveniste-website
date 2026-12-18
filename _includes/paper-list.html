@@ -1,0 +1,54 @@
+{% comment %}
+  Renders one section of the Research page from a list in _data/papers.yml.
+  Usage:  {% include paper-list.html title="Working Papers" papers=site.data.papers.working_papers %}
+  Prints nothing if the list is empty. You should not need to edit this file.
+{% endcomment %}
+{% assign papers = include.papers %}
+{% if papers and papers.size > 0 %}
+<h2>{{ include.title }}</h2>
+<ul class="papers">
+{% for p in papers %}
+  <li>
+    {% if p.url %}{% if p.url contains "://" %}{% assign href = p.url %}{% else %}{% assign href = p.url | relative_url %}{% endif %}{% endif %}
+    <span class="paper-title">{% if p.url %}<a href="{{ href }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span>
+    {%- if p.note %} <em class="paper-note">({{ p.note }})</em>{% endif %}
+
+    {% if p.coauthors and p.coauthors.size > 0 %}
+    <br><span class="paper-coauthors">with
+    {%- for name in p.coauthors -%}
+      {%- if forloop.first -%}{%- elsif forloop.last %} and{% else %},{% endif %}
+      {% assign site_url = site.data.coauthors[name] -%}
+      {%- if site_url -%}<a href="{{ site_url }}">{{ name }}</a>{%- else -%}{{ name }}{%- endif -%}
+    {%- endfor -%}
+    </span>
+    {% endif %}
+
+    {% if p.venue %}
+    <br><span class="paper-venue">{{ p.venue | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>
+    {% endif %}
+
+    {% if p.links %}
+    <br><span class="paper-links">
+    {%- for l in p.links -%}
+      {% if l.url contains "://" %}{% assign lh = l.url %}{% else %}{% assign lh = l.url | relative_url %}{% endif -%}
+      [<a href="{{ lh }}">{{ l.label }}</a>]{% unless forloop.last %} {% endunless %}
+    {%- endfor -%}
+    </span>
+    {% endif %}
+
+    {% if p.coverage %}
+    <br><span class="paper-coverage">Selected coverage:
+    {%- for c in p.coverage %} <a href="{{ c.url }}">{{ c.label }}</a>{% unless forloop.last %},{% endunless %}{% endfor -%}
+    </span>
+    {% endif %}
+
+    {% if p.abstract %}
+    <details>
+      <summary>Abstract</summary>
+      <p>{{ p.abstract | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+    </details>
+    {% endif %}
+  </li>
+{% endfor %}
+</ul>
+{% endif %}

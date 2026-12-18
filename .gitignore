@@ -1,0 +1,8 @@
+# Files Jekyll creates when you preview the site on your computer
+_site/
+.jekyll-cache/
+.sass-cache/
+.jekyll-metadata
+Gemfile.lock
+vendor/
+.DS_Store
