@@ -34,6 +34,11 @@ photo_round: false   # true = circle (use a square photo)
 # ---------------------------------------------------------------------
 theme_color: "#267CB9"
 
+# Thickness of headings (your name, "About me", "Working Papers"...).
+#   400 = normal   700 = bold (theme default)
+# The font only comes in these two weights, so other numbers round to one of them.
+heading_weight: 500
+
 # ---------------------------------------------------------------------
 #  Menu (sidebar). Use a path like /research/ for pages of this site,
 #  a file name like /BenvenisteCV.pdf for a PDF, or a full https:// link
