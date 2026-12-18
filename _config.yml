@@ -21,7 +21,9 @@ description: >-
 
 # Optional profile photo shown in the sidebar. Put the image in the
 # `images/` folder and uncomment the line below.
-# photo: images/profile.jpg
+photo: images/profile.jpg
+photo_width: 160     # width in pixels; the height follows
+photo_round: false   # true = circle (use a square photo)
 
 # ---------------------------------------------------------------------
 #  Menu (sidebar). Use a path like /research/ for pages of this site,
