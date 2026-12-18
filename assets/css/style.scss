@@ -7,13 +7,19 @@
 @import "fonts";
 @import "rouge-github";
 
-// 2) Customizations on top of the theme. Change colors here.
-$link-color:  #267CB9;   // links (theme default blue)
-$link-hover:  #1a5a87;   // links on mouse-over
+// 2) Customizations on top of the theme.
+//    The main color is set by `theme_color` in _config.yml (the "site.theme_color"
+//    tag below is replaced by that value when the site is built).
+$link-color:  {{ site.theme_color | default: "#267CB9" }};   // links, icons, accents
+$link-hover:  darken($link-color, 12%);   // links on mouse-over (automatic)
 $text-color:  #595959;   // body text
 $title-color: #222;      // titles
+$heading-weight: {{ site.heading_weight | default: 700 }};   // set by `heading_weight` in _config.yml
 
-body  { color: $text-color; font-size: 15px; }
+h1, h2, h3, h4, h5, h6 { font-weight: $heading-weight; }
+
+// Font of the whole site: set by `font_family` in _config.yml.
+body  { color: $text-color; font-size: 15px; font-family: {{ site.font_family | default: '"Noto Sans", Helvetica, Arial, sans-serif' }}; }
 a     { color: $link-color; }
 a:hover, a:focus { color: $link-hover; font-weight: inherit; text-decoration: underline; }
 
@@ -22,7 +28,9 @@ header h1 { margin-bottom: 10px; }
 header h1 a { color: $title-color; }
 header h1 a:hover { text-decoration: none; }
 header .position { margin: 0 0 2px; font-size: 13px; }
-header .photo { display: block; width: 160px; margin: 18px 0 0; border-radius: 4px; }
+// Photo: width is set by `photo_width` in _config.yml.
+header .photo { display: block; height: auto; margin: 18px 0 0; border-radius: 4px; }
+header .photo.round { border-radius: 50%; object-fit: cover; }
 
 header nav ul { list-style: none; padding: 0; margin: 24px 0; }
 header nav li { margin: 0 0 8px; font-size: 15px; }
@@ -30,6 +38,12 @@ header nav a.current { color: $title-color; font-weight: 700; }
 
 header .contact { font-size: 12px; line-height: 1.6; }
 header .contact p { margin-bottom: 10px; }
+
+// Icon links (CV, LinkedIn, GitHub). Change `width`/`height` to resize them.
+header .icons { display: flex; gap: 14px; align-items: center; margin-top: 14px; }
+header .icons a { color: $link-color; line-height: 0; }
+header .icons a:hover { color: $link-hover; }
+header .icons .icon { width: 24px; height: 24px; }
 
 // ---- Content ---------------------------------------------------------
 section h1 { font-size: 24px; margin-bottom: 24px; }
