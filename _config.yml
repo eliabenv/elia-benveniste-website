@@ -26,6 +26,15 @@ photo_width: 160     # width in pixels; the height follows
 photo_round: false   # true = circle (use a square photo)
 
 # ---------------------------------------------------------------------
+#  Theme color: used for links, icons, the "Next presentations" box and
+#  the hover color (computed automatically, a bit darker).
+#  Any CSS color works. Some ideas:
+#    "#267CB9" original blue     "#1F4E79" navy       "#2E6F5E" forest green
+#    "#7A1F2B" burgundy          "#B35C1E" burnt orange "#5B3C88" purple
+# ---------------------------------------------------------------------
+theme_color: "#267CB9"
+
+# ---------------------------------------------------------------------
 #  Menu (sidebar). Use a path like /research/ for pages of this site,
 #  a file name like /BenvenisteCV.pdf for a PDF, or a full https:// link
 #  for external pages. Order here = order on the site.
