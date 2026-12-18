@@ -15,6 +15,6 @@ I am a co-organizer of the [OCE Research Seminars](https://sites.google.com/view
 
 
 <!-- Update this box whenever you have new talks. Delete the whole <div>…</div> to hide it. -->
-<div class="news" markdown="1">
-**Next presentations:** Rome (28–29 January 2027, Kiel-CEPR-World Bank African Economic Development Conference); Girona (4 February 2027, invited seminar); Parma (9 February 2027, invited seminar).
-</div>
+<!-- <div class="news" markdown="1"> -->
+Next presentations: Rome (28–29 January 2027, Kiel-CEPR-World Bank African Economic Development Conference); Girona (4 February 2027, invited seminar); Parma (9 February 2027, invited seminar).
+<!--  </div> -->
