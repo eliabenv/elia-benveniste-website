@@ -39,6 +39,13 @@ theme_color: "#267CB9"
 # The font only comes in these two weights, so other numbers round to one of them.
 heading_weight: 500
 
+# Font of the whole site: a list of fonts, the first one installed on the
+# visitor's computer is used (Windows has no Helvetica, so Arial is used there).
+#   Helvetica (like Davide Cantoni's site):  'Helvetica, Arial, sans-serif'
+#   Noto Sans (theme default):               '"Noto Sans", Helvetica, Arial, sans-serif'
+#   A serif font, for example:               'Georgia, "Times New Roman", serif'
+font_family: 'Helvetica, Arial, sans-serif'
+
 # ---------------------------------------------------------------------
 #  Menu (sidebar). Use a path like /research/ for pages of this site,
 #  a file name like /BenvenisteCV.pdf for a PDF, or a full https:// link
