@@ -21,8 +21,12 @@
         <p class="position">{{ p | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
         {% endfor %}
 
-        {% if site.photo %}
-        <img class="photo" src="{{ site.photo | relative_url }}" alt="{{ site.title }}">
+        {% comment %} Photo: shown only if `photo:` is set in _config.yml AND the file exists. {% endcomment %}
+        {% assign photo_path = site.photo | prepend: "/" %}
+        {% assign photo_file = site.static_files | where: "path", photo_path | first %}
+        {% if site.photo and photo_file %}
+        <img class="photo{% if site.photo_round %} round{% endif %}" src="{{ site.photo | relative_url }}" alt="{{ site.title }}"
+             style="width: {{ site.photo_width | default: 160 }}px;{% if site.photo_round %} height: {{ site.photo_width | default: 160 }}px;{% endif %}">
         {% endif %}
 
         <nav>
@@ -42,10 +46,10 @@
           <p><strong>Contact:</strong><br>
           {% for e in site.emails %}{{ e }}<br>{% endfor %}
           </p>
-          <p>
+          <p class="icons">
           {% for l in site.links %}
             {% if l.url contains "://" %}{% assign href = l.url %}{% else %}{% assign href = l.url | relative_url %}{% endif %}
-            <a href="{{ href }}">{{ l.title }}</a>{% unless forloop.last %} &middot; {% endunless %}
+            <a href="{{ href }}" title="{{ l.title }}" aria-label="{{ l.title }}">{% if l.icon %}{% include icons/{{ l.icon }}.svg %}{% else %}{{ l.title }}{% endif %}</a>
           {% endfor %}
           </p>
         </div>
