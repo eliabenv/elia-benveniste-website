@@ -83,8 +83,8 @@ links:
 # The site lives at https://eliabenv.github.io/elia-benveniste-website/
 # If you ever move it to https://eliabenv.github.io/ (a repository named
 # eliabenv.github.io) or to a custom domain, set baseurl to "".
-url: https://eliabenv.github.io
-baseurl: /elia-benveniste-website
+url: https://www.eliabenveniste.com
+baseurl: ""
 
 theme: jekyll-theme-minimal
 plugins:
